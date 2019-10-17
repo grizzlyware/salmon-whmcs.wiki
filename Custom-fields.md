@@ -18,7 +18,7 @@ $relaventModel->customFieldStore()->get('control_panel');
 $relaventModel->customFieldStore()->get('controlPanel');
 ```
 
-If you need direct access to the CustomFieldValue model, you query that from the data store:
+If you need direct access to the CustomFieldValue model, you can query that from the data store:
 
 ```
 // Assign the data store to a variable for shorter example code
